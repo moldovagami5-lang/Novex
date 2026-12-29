@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "novex",
+  "version": "${version}",
+  "name": "NOVEX Client",
+  "description": "NOVEX Minecraft Client",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.novex.NovexClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
